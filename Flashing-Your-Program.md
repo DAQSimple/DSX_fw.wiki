@@ -12,5 +12,4 @@
 11. Click on Program & Verify
 12. Click on Start in the Download dialogue window
 13. The DSX should now have the updated firmware
-
  
