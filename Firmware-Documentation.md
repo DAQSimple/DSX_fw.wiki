@@ -1,1 +1,1 @@
-See (this link) for the full firmware documentation.
+See [here](https://docs.google.com/document/d/1IDChy5lLOg5-BN8EFkbXRlc7TSccCez4l8VPZt8HJRs/edit?usp=sharing) for the full firmware documentation.
